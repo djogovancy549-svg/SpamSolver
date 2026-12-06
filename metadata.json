@@ -1,0 +1,6 @@
+{
+  "name": "Pengaduan SPAM",
+  "description": "Aplikasi Pengaduan Masyarakat BLUD SPAM dengan Sistem Kuota dan PIN Sekali Pakai",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
